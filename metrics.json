@@ -1,0 +1,230 @@
+{
+  "trained_at_utc": "2026-12-29T18:04:32+00:00",
+  "seed": 42,
+  "dataset": {
+    "source": "OpenML dataset 1597 (ULB credit card fraud), via sklearn.datasets.fetch_openml(data_id=1597)",
+    "rows": 284807,
+    "fraud_rows": 492,
+    "legitimate_rows": 284315,
+    "fraud_rate": 0.001727,
+    "columns": [
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9",
+      "V10",
+      "V11",
+      "V12",
+      "V13",
+      "V14",
+      "V15",
+      "V16",
+      "V17",
+      "V18",
+      "V19",
+      "V20",
+      "V21",
+      "V22",
+      "V23",
+      "V24",
+      "V25",
+      "V26",
+      "V27",
+      "V28",
+      "Amount",
+      "Class"
+    ]
+  },
+  "split": {
+    "train_rows": 170884,
+    "train_fraud": 295,
+    "validation_rows": 56961,
+    "validation_fraud": 98,
+    "test_rows": 56962,
+    "test_fraud": 99
+  },
+  "majority_class_test_accuracy": 0.998262,
+  "models": {
+    "logistic_regression_balanced": {
+      "validation": {
+        "pr_auc_average_precision": 0.6851,
+        "roc_auc": 0.9795,
+        "tuned_threshold": 0.9999999976748528,
+        "at_tuned_threshold": {
+          "threshold": 1.0,
+          "precision": 0.8605,
+          "recall": 0.7551,
+          "f1": 0.8043,
+          "confusion": {
+            "tn": 56851,
+            "fp": 12,
+            "fn": 24,
+            "tp": 74
+          },
+          "alerts": 86
+        },
+        "at_0_5": {
+          "threshold": 0.5,
+          "precision": 0.0604,
+          "recall": 0.8776,
+          "f1": 0.1129,
+          "confusion": {
+            "tn": 55524,
+            "fp": 1339,
+            "fn": 12,
+            "tp": 86
+          },
+          "alerts": 1425
+        }
+      }
+    },
+    "smote_logistic_regression": {
+      "validation": {
+        "pr_auc_average_precision": 0.6847,
+        "roc_auc": 0.9788,
+        "tuned_threshold": 0.9999999986100956,
+        "at_tuned_threshold": {
+          "threshold": 1.0,
+          "precision": 0.8605,
+          "recall": 0.7551,
+          "f1": 0.8043,
+          "confusion": {
+            "tn": 56851,
+            "fp": 12,
+            "fn": 24,
+            "tp": 74
+          },
+          "alerts": 86
+        },
+        "at_0_5": {
+          "threshold": 0.5,
+          "precision": 0.0606,
+          "recall": 0.8878,
+          "f1": 0.1135,
+          "confusion": {
+            "tn": 55515,
+            "fp": 1348,
+            "fn": 11,
+            "tp": 87
+          },
+          "alerts": 1435
+        }
+      }
+    },
+    "random_forest_balanced": {
+      "validation": {
+        "pr_auc_average_precision": 0.7994,
+        "roc_auc": 0.9535,
+        "tuned_threshold": 0.3498903593910651,
+        "at_tuned_threshold": {
+          "threshold": 0.34989,
+          "precision": 0.8941,
+          "recall": 0.7755,
+          "f1": 0.8306,
+          "confusion": {
+            "tn": 56854,
+            "fp": 9,
+            "fn": 22,
+            "tp": 76
+          },
+          "alerts": 85
+        },
+        "at_0_5": {
+          "threshold": 0.5,
+          "precision": 0.9333,
+          "recall": 0.7143,
+          "f1": 0.8092,
+          "confusion": {
+            "tn": 56858,
+            "fp": 5,
+            "fn": 28,
+            "tp": 70
+          },
+          "alerts": 75
+        }
+      }
+    },
+    "extra_trees_balanced": {
+      "validation": {
+        "pr_auc_average_precision": 0.8159,
+        "roc_auc": 0.9691,
+        "tuned_threshold": 0.6061595426385123,
+        "at_tuned_threshold": {
+          "threshold": 0.60616,
+          "precision": 0.9359,
+          "recall": 0.7449,
+          "f1": 0.8295,
+          "confusion": {
+            "tn": 56858,
+            "fp": 5,
+            "fn": 25,
+            "tp": 73
+          },
+          "alerts": 78
+        },
+        "at_0_5": {
+          "threshold": 0.5,
+          "precision": 0.9024,
+          "recall": 0.7551,
+          "f1": 0.8222,
+          "confusion": {
+            "tn": 56855,
+            "fp": 8,
+            "fn": 24,
+            "tp": 74
+          },
+          "alerts": 82
+        }
+      }
+    }
+  },
+  "selected_model": "extra_trees_balanced",
+  "selected_threshold": 0.6061595426385123,
+  "test": {
+    "pr_auc_average_precision": 0.8778,
+    "roc_auc": 0.9566,
+    "at_tuned_threshold": {
+      "threshold": 0.60616,
+      "precision": 0.9634,
+      "recall": 0.798,
+      "f1": 0.8729,
+      "confusion": {
+        "tn": 56860,
+        "fp": 3,
+        "fn": 20,
+        "tp": 79
+      },
+      "alerts": 82
+    },
+    "at_0_5": {
+      "threshold": 0.5,
+      "precision": 0.9326,
+      "recall": 0.8384,
+      "f1": 0.883,
+      "confusion": {
+        "tn": 56857,
+        "fp": 6,
+        "fn": 16,
+        "tp": 83
+      },
+      "alerts": 89
+    }
+  },
+  "top_features_by_permutation_importance": [
+    "V14",
+    "V12",
+    "V17",
+    "V4",
+    "Amount",
+    "V10",
+    "V3",
+    "V11",
+    "V26",
+    "V9"
+  ]
+}

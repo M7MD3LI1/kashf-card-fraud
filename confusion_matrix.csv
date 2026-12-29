@@ -1,0 +1,3 @@
+actual\predicted,legitimate,fraud
+legitimate,56860,3
+fraud,20,79
